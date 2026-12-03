@@ -3,9 +3,12 @@
 ## Reporting a vulnerability
 
 Please do not open a public GitHub issue for a suspected security
-vulnerability. Instead, email `security@traceflow.example` (placeholder)
-with a description and, if possible, a reproduction. We aim to acknowledge
-within 3 business days.
+vulnerability. Instead, use GitHub's private vulnerability reporting for
+this repository: open the
+[Security tab](https://github.com/samirsahoo/traceflow-lite/security/advisories/new)
+and choose **Report a vulnerability**. That opens a private advisory
+visible only to the maintainers. Include a description and, if possible, a
+reproduction. We aim to acknowledge within 3 business days.
 
 ## What this project does to reduce risk (Section 24)
 

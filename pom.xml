@@ -11,7 +11,7 @@
 
     <name>TraceFlow Lite</name>
     <description>Lightweight, OpenTelemetry-native observability starter for Java/Spring Boot on Kubernetes and OpenShift</description>
-    <url>https://github.com/traceflow/traceflow-lite</url>
+    <url>https://github.com/samirsahoo/traceflow-lite</url>
 
     <licenses>
         <license>
@@ -19,6 +19,21 @@
             <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
         </license>
     </licenses>
+
+    <scm>
+        <connection>scm:git:https://github.com/samirsahoo/traceflow-lite.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/samirsahoo/traceflow-lite.git</developerConnection>
+        <url>https://github.com/samirsahoo/traceflow-lite</url>
+        <tag>HEAD</tag>
+    </scm>
+
+    <developers>
+        <developer>
+            <id>samirsahoo</id>
+            <name>Samir Kumar Sahoo</name>
+            <url>https://github.com/samirsahoo</url>
+        </developer>
+    </developers>
 
     <modules>
         <module>traceflow-core</module>
