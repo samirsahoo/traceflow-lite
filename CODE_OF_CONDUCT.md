@@ -23,8 +23,8 @@ harassment, and publishing others' private information without permission.
 ## Enforcement
 
 Report abusive, harassing, or otherwise unacceptable behaviour to
-`conduct@traceflow.example` (placeholder). All complaints will be reviewed
-and investigated promptly and fairly.
+conduct@gettraceflow.com. Reports go only to the project maintainers. All
+complaints will be reviewed and investigated promptly and fairly.
 
 Adapted from the [Contributor Covenant](https://www.contributor-covenant.org),
 version 2.1.
