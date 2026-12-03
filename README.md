@@ -47,7 +47,7 @@ Not yet published to Maven Central - install the three library modules
 into your local `~/.m2` repository first:
 
 ```bash
-git clone <repo>
+git clone https://github.com/samirsahoo/traceflow-lite.git
 cd traceflow-lite
 mvn -pl traceflow-core,traceflow-spring-boot-autoconfigure,traceflow-spring-boot-starter -am install -DskipTests
 ```
@@ -169,7 +169,7 @@ at [docs/architecture-diagram.html](docs/architecture-diagram.html).
 ## Quick Start
 
 ```bash
-git clone <repo>
+git clone https://github.com/samirsahoo/traceflow-lite.git
 cd traceflow-lite
 mvn clean verify
 docker compose up -d --build

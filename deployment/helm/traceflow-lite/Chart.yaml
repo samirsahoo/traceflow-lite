@@ -8,7 +8,9 @@ keywords:
   - observability
   - opentelemetry
   - kubernetes
-home: https://github.com/traceflow/traceflow-lite
+home: https://github.com/samirsahoo/traceflow-lite
+sources:
+  - https://github.com/samirsahoo/traceflow-lite
 
 # Section 18: "clearly document whether TraceFlow installs dependencies or
 # expects existing infrastructure." Answer: by default it does NOT - every
